@@ -16,3 +16,26 @@ then the simple_vehicle.jbeam. Import only the main part, simple_traffic_vehicle
 
 At the moment, the blender jbeam tool seems to only be able to export one jbeam object at a time, so to play it save, im also only loading one at a time
 
+Adjust the position of the nodes so that they resemble new the bodyshape. Try to select the same nodes on the left and right side of the car together, to ensure that they stay parallel to eachother
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/61a1a940-94ce-4537-96c9-b0a9950487bb)
+
+Select the jbeam object in the scene tree and export it back to the simple_vehicle.jbeam
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/3fafc154-e569-47d5-9f60-a0695f883e89)
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/e99e159b-6ff0-4bc7-8765-4d30bfe52e3e)
+
+Keep blender open, open/reload the jbeam file in the text editor. Exchange the names of the meshes in the `flexbody` section.
+If theres multiple options, choose the most standard one. Many mesh names might already line up, since beamNG is somewhat consistent with naming between vehicles
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/14be2025-b5e4-4695-93ff-adf71fc27dcb)
+
+The meshes are loosely visually grouped into sections, body, engine, dashboard, doors...
+
+Notice that for the glass and lights, you need to change the name just under `deformGroup`
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/fe303857-56e0-4125-b991-474fbab92d43)
+
+Load the car in beamNG, and it may look something like this
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/0ffe1924-b735-4f53-8263-cf619cb28516)
+
+
