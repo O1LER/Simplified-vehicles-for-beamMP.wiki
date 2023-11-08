@@ -18,6 +18,7 @@ Try to get both weight and weight distribution close
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/f0925a2f-2812-4355-99c9-193865be1278)
 
 For the weight distribution, you can play around with the individual weights of the nodes b1, b2 and f4
+
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/6849e630-c9b6-4b40-8561-fb44319bfcd5)
 
-
+[Next Page](https://github.com/O1LER/Simplified-vehicles-for-beamMP/wiki/simple_vehicle_suspension.jbeam)
