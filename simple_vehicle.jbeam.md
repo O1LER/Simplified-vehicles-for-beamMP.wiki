@@ -49,5 +49,13 @@ Locate the wheels in the `slots` section and adjust the nodeOffset on z axis for
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/ac839659-b838-4e65-a169-4cf971bbff59)
 
-[Next page](https://github.com/O1LER/Simplified-vehicles-for-beamMP/wiki/simple_vehicle_parts.jbeam)
 
+Adjust the position of the light sources
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/995a2b00-056c-4266-893a-ec97b849b537)
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/51115000-8577-4fa7-ade1-e5c3f303aff1)
+
+`baseTranslation` z axis for back/forth and x axis for up/down
+
+[Next page](https://github.com/O1LER/Simplified-vehicles-for-beamMP/wiki/simple_vehicle_parts.jbeam)
