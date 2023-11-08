@@ -36,3 +36,14 @@ Adjust the `hubRadius` and `hubWidth` (maybe also `wheelOffset`) of the node/bea
 So that it fits the used tire
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/8120b1b4-c685-454c-b0a6-6e3ef0698d1d)
+
+You should now have something that resembles the original car, but with less nodes/beams
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/800c6b30-be81-46d8-a3c0-054a1d09b1ce)
+
+Feel free to polish the work by adding a steering wheel or different bumpers/wheels.
+For me this is usable and good enough as a first version. Additional parts can always be added later
+
+Upload the four files to this github repo (in the branch of the car you worked on) and pick the next :-P
+
+Thanks and greetings, O1LER
