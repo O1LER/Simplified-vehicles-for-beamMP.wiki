@@ -27,6 +27,7 @@ Select the jbeam object in the scene tree and export it back to the simple_vehic
 
 Keep blender open, open/reload the jbeam file in the text editor. Exchange the names of the meshes in the `flexbody` section.
 If theres multiple options, choose the most standard one. Many mesh names might already line up, since beamNG is somewhat consistent with naming between vehicles
+
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/14be2025-b5e4-4695-93ff-adf71fc27dcb)
 
 The meshes are loosely visually grouped into sections, body, engine, dashboard, doors...
