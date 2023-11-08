@@ -32,7 +32,7 @@ If theres multiple options, choose the most standard one. I used a standard vari
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/b99a5faa-3d10-47d2-83ab-a31ef3af9b8a)
 
-Every mesh that does not fit the appearance of the standard vehicle in beamNG, i deleted in blender, so that you should end up with only the basic option of a part, instead of three different ones
+Personally, i delete every mesh that does not fit the appearance of the standard vehicle in blender, so that i should end up with only the basic option of a part, instead of three different ones. Less clutter and confusion, but you do you.
 
 Many mesh names might already line up, since beamNG is somewhat consistent with naming between vehicles
 
