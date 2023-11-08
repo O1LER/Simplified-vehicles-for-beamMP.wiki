@@ -12,6 +12,6 @@ You can check the alignment with the meshes visually and adjust if necessary. Th
 
 Adjust the strut values for `beamSpring` and `beamDamp` if necessary, according to the vehicle weight
 
-![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/1e074e9a-1852-4690-98fd-e4cdd62c22c8)
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/d0e52020-7044-4230-b683-b4809624fd60)
 
 Next Page
