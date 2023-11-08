@@ -5,8 +5,8 @@ First part we are going to touch is the main part
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/e0d5c13e-db57-4e56-9feb-6ea3c7f225f2)
 
 Notice that its marked `isAuxiliary`. This means, in order to see the part in the ingame part selector, you need to activate the `Show auxiliary content` box later on in beamNG.
-![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/15738a73-2fbc-4f6e-ba5c-cc5a8c0a32e0)
 
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/15738a73-2fbc-4f6e-ba5c-cc5a8c0a32e0)
 
 Open up blender, import the vehicle.dae
 
