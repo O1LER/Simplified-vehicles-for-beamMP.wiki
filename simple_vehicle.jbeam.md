@@ -53,6 +53,8 @@ Locate the wheels in the `slots` section and adjust the nodeOffset on z axis for
 Adjust the position of the light sources
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/995a2b00-056c-4266-893a-ec97b849b537)
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/ef727f84-e57a-483d-8803-99906ff14d7e)
+
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/51115000-8577-4fa7-ade1-e5c3f303aff1)
 
