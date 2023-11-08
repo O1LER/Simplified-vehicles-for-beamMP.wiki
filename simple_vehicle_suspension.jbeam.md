@@ -2,7 +2,7 @@ Contains all suspension elements
 
 Simple_traffic cars are setup a bit differently than their more realistic counterparts. In the main body there are directly the wheels as a subpart. Inside the wheels lives the suspension. I can only assume, but i guess the simple_traffic cars started their life with only wheels, no suspension, so it was added later as a subpart of the wheels. Strange, but works
 
-For us, this means that by moving the wheels in the `simple_vehicle.jbeam` the suspension should already line up pretty good
+For us, this means that by moving the wheels in the `simple_vehicle.jbeam` in a previous step, the suspension should already line up pretty good
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/c93cd354-8bef-48cc-b8e2-f137c8703466)
 
