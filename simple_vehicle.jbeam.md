@@ -1,4 +1,4 @@
-First file we are going to adjust. Skip over the engine and transmission.
+First file we are going to adjust, contains engine, transmission and the main body. Skip over the engine and transmission.
 
 First part we are going to touch is the main part
 
