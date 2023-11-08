@@ -12,7 +12,7 @@ With all parts present on the car, we can now adjust the weight of it. Thats in 
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/25baab18-ca35-4a31-b4e5-8dda57183072)
 
-Try to get both weight and weight distribution close
+Adjust `scaleNodeweight`. Try to get both weight and weight distribution close
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/dab8885a-2aa1-4770-a15f-5d1a03ff47e3)
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/f0925a2f-2812-4355-99c9-193865be1278)
