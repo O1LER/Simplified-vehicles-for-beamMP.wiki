@@ -14,4 +14,4 @@ Adjust the strut values for `beamSpring` and `beamDamp` if necessary, according 
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/d0e52020-7044-4230-b683-b4809624fd60)
 
-Next Page
+[Next Page](https://github.com/O1LER/Simplified-vehicles-for-beamMP/wiki/simple_vehicle_wheels.jbeam)
