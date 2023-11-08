@@ -1,6 +1,6 @@
 Contains subparts like bumpers, hood and trunk.
 
-Just like before, import the jbeam in blender, adjust a part, export it
+Just like before, import the jbeam in blender, adjust the node positions, export it
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/f5d34435-c994-4b61-ba85-2e99b1a7d814)
 
