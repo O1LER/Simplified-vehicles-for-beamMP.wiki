@@ -4,7 +4,9 @@ First part we are going to touch is the main part
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/e0d5c13e-db57-4e56-9feb-6ea3c7f225f2)
 
-Notice that its marked `isAuxiliary`. This means, in order to see the part in the ingame part selector, you need to activate the `Show auxiliary content` box later on.
+Notice that its marked `isAuxiliary`. This means, in order to see the part in the ingame part selector, you need to activate the `Show auxiliary content` box later on in beamNG.
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/15738a73-2fbc-4f6e-ba5c-cc5a8c0a32e0)
+
 
 Open up blender, import the vehicle.dae
 
@@ -16,7 +18,7 @@ then the simple_vehicle.jbeam. Import only the main part, simple_traffic_vehicle
 
 At the moment, the blender jbeam tool seems to only be able to export one jbeam object at a time, so to play it save, im also only loading one at a time
 
-Adjust the position of the nodes so that they resemble new the bodyshape. Try to select the same nodes on the left and right side of the car together, to ensure that they stay parallel to eachother
+Adjust the position of the nodes so that they resemble new the bodyshape. Try to select the same nodes on the left and right side of the car together, to ensure that they stay parallel to eachother. For distance adjustments in left/right, i use the scale tool, since this guarantees that both nodes on the left and right side will stay an equal distance away from the centerline
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/61a1a940-94ce-4537-96c9-b0a9950487bb)
 
