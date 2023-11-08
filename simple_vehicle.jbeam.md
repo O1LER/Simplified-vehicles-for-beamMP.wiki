@@ -18,7 +18,7 @@ then the simple_vehicle.jbeam. Import only the main part, simple_traffic_vehicle
 
 At the moment, the blender jbeam tool seems to only be able to export one jbeam object at a time, so to play it save, im also only loading one at a time
 
-Adjust the position of the nodes so that they resemble new the bodyshape. Try to select the same nodes on the left and right side of the car together, to ensure that they stay parallel to eachother. For distance adjustments in left/right, i use the scale tool, since this guarantees that both nodes on the left and right side will stay an equal distance away from the centerline
+Adjust the position of the nodes so that they resemble the new bodyshape. Try to select the same nodes on the left and right side of the car together, to ensure that they stay parallel to eachother. For distance adjustments in left/right, i use the scale tool, since this guarantees that both nodes on the left and right side will stay an equal distance away from the centerline
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/61a1a940-94ce-4537-96c9-b0a9950487bb)
 
@@ -27,8 +27,14 @@ Select the jbeam object in the scene tree and export it back to the simple_vehic
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/3fafc154-e569-47d5-9f60-a0695f883e89)
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/e99e159b-6ff0-4bc7-8765-4d30bfe52e3e)
 
-Keep blender open, open/reload the jbeam file in the text editor. Exchange the names of the meshes in the `flexbody` section.
-If theres multiple options, choose the most standard one. Many mesh names might already line up, since beamNG is somewhat consistent with naming between vehicles
+Keep blender open, open/reload the jbeam file in the text editor. Exchange the names of the meshes in the `flexbody` section, referencing the mesh names in blender.
+If theres multiple options, choose the most standard one. I used a standard variant as a guideline, for example this bland wendover
+
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/b99a5faa-3d10-47d2-83ab-a31ef3af9b8a)
+
+Every mesh that does not fit the appearance of the standard vehicle in beamNG, i deleted in blender, so that you should end up with only the basic option of a part, instead of three different ones
+
+Many mesh names might already line up, since beamNG is somewhat consistent with naming between vehicles
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/14be2025-b5e4-4695-93ff-adf71fc27dcb)
 
