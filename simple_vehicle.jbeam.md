@@ -55,9 +55,6 @@ Once you got all (most) of the parts that are attached to the body itself, we ca
 Locate the suspension in the `slots` section and adjust the nodeOffset on z axis for back/forth and x axis for up/down
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/e6be9874-675f-414a-8dcd-d0e616a6d7e5)
 
-![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/ac839659-b838-4e65-a169-4cf971bbff59)
-
-
 Adjust the position of the light sources
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/995a2b00-056c-4266-893a-ec97b849b537)
