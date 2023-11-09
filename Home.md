@@ -6,7 +6,7 @@ Basic knowledge of beamNG vehicle modding is necessary. Theoretically all you ne
 
 Personally, i use Github Desktop to make updating to this repo easy, but file managment on your PC is up to you.
 
-You can start with either the original beamNG simple_traffic files of the covet, or grab the files from [bastion for rwd](https://github.com/O1LER/Simplified-vehicles-for-beamMP/tree/33d8b7bf143e64dc2a94a936dae0a4246ccb0165/vehicles/bastion/simple_traffic) or [wendover for fwd](https://github.com/O1LER/Simplified-vehicles-for-beamMP/tree/e3419dfee757e0c95cdeed7a9a9b8b660a06b706/vehicles/wendover/simple_traffic)
+You can start with either the [bastion for rwd](https://github.com/O1LER/Simplified-vehicles-for-beamMP/tree/33d8b7bf143e64dc2a94a936dae0a4246ccb0165/vehicles/bastion/simple_traffic) or [wendover for fwd](https://github.com/O1LER/Simplified-vehicles-for-beamMP/tree/e3419dfee757e0c95cdeed7a9a9b8b660a06b706/vehicles/wendover/simple_traffic)
 
 I recommend using bastion or wendover from this repo, since they are already trimmed down to the minimal parts necessary.
 
