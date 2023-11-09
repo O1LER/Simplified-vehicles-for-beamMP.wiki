@@ -51,9 +51,9 @@ Check the beamNG console the see which mesh failed to load, and correct/check th
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/dcb42be9-2094-46d4-bebe-a608b6d30a4a)
 
-Once you got all (most) of the parts that are attached to the body itself, we can move on to adjust the wheel positions.
-Locate the wheels in the `slots` section and adjust the nodeOffset on z axis for back/forth and x axis for up/down
-![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/9db84d90-801f-4aec-b142-e3dffc66cc46)
+Once you got all (most) of the parts that are attached to the body itself, we can move on to adjust the suspension positions.
+Locate the suspension in the `slots` section and adjust the nodeOffset on z axis for back/forth and x axis for up/down
+![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/e6be9874-675f-414a-8dcd-d0e616a6d7e5)
 
 ![image](https://github.com/O1LER/Simplified-vehicles-for-beamMP/assets/44237025/ac839659-b838-4e65-a169-4cf971bbff59)
 
