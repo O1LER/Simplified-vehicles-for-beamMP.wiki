@@ -2,8 +2,14 @@ First file we are going to adjust, contains engine, transmission and the main bo
 
 First part we are going to touch is the main part
 
-```
-https://github.com/O1LER/Simplified-vehicles-for-beamMP/blob/8e48b515b9dc110897de93ddd10e4499231e7afb/vehicles/wendover/simple_traffic/simple_wendover.jbeam#L240-L246
+```json
+"simple_traffic_wendover": {
+    "information":{
+        "authors":"synsol, O1LER",
+        "isAuxiliary": true,
+        "name":"SIMPLE TRAFFIC",
+        "value":30000,
+    },
 ```
 
 Notice that its marked `isAuxiliary`. This means, in order to see the part in the ingame part selector, you need to activate the `Show auxiliary content` box later on in beamNG.
