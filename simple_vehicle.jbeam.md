@@ -9,7 +9,7 @@ First part we are going to touch is the main part
         "isAuxiliary": true,
         "name":"SIMPLE TRAFFIC",
         "value":30000,
-    },
+    }
 ```
 
 Notice that its marked `isAuxiliary`. This means, in order to see the part in the ingame part selector, you need to activate the `Show auxiliary content` box later on in beamNG.
