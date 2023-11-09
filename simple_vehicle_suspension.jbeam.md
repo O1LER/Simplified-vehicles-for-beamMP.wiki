@@ -1,6 +1,8 @@
 Contains all suspension elements
 
-Simple_traffic cars are setup a bit differently than their more realistic counterparts. In the main body there are directly the wheels as a subpart. Inside the wheels lives the suspension. I can only assume, but i guess the simple_traffic cars started their life with only wheels, no suspension, so it was added later as a subpart of the wheels. Strange, but works
+~~Simple_traffic cars are setup a bit differently than their more realistic counterparts. In the main body there are directly the wheels as a subpart. Inside the wheels lives the suspension. I can only assume, but i guess the simple_traffic cars started their life with only wheels, no suspension, so it was added later as a subpart of the wheels. Strange, but works~~
+
+## Hold on with that, going to change the part tree around, to what it actually should be
 
 For us, this means that by moving the wheels in the `simple_vehicle.jbeam` in a previous step, the suspension should already line up pretty good
 
